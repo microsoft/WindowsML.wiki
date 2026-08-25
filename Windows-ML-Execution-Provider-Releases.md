@@ -1,5 +1,3 @@
-# Windows ML execution provider releases
-
 Windows ML includes dynamically-acquired execution providers via the Windows ML `ExecutionProviderCatalog` APIs. To learn more about how to use these, see [Install Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/initialize-execution-providers) and [Register Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/register-execution-providers). Updated versions of the execution providers are made available via [Windows Update's optional nonsecurity preview releases, a.k.a. "D week releases"](https://learn.microsoft.com/windows/deployment/update/release-cycle#optional-nonsecurity-preview-release).
 
 ## Windows ML 2.x
