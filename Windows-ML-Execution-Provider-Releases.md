@@ -1,4 +1,4 @@
-Windows ML includes dynamically-acquired execution providers via the Windows ML `ExecutionProviderCatalog` APIs. To learn more about how to use these, see [Install Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/initialize-execution-providers) and [Register Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/register-execution-providers). Updated versions of the execution providers are made available via [Windows Update's optional nonsecurity preview releases, a.k.a. "D week releases"](https://learn.microsoft.com/windows/deployment/update/release-cycle#optional-nonsecurity-preview-release).
+Windows ML includes dynamically-acquired execution providers via the Windows ML `ExecutionProviderCatalog` APIs. To learn more about how to use these, see [Install Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/initialize-execution-providers) and [Register Windows ML EPs](https://learn.microsoft.com/windows/ai/new-windows-ml/register-execution-providers). Most updated versions of the execution providers are made available via [Windows Update's optional nonsecurity preview releases, a.k.a. "D week releases"](https://learn.microsoft.com/windows/deployment/update/release-cycle#optional-nonsecurity-preview-release). Other execution providers, such as WebGPU, are made available on specific dates.
 
 ## Windows ML 2.x
 
@@ -13,7 +13,7 @@ The following execution providers are available to developers using [Microsoft.W
 | [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.80.0`<br>OpenVINO: `1.4.1`<br>Released: `2026 6D` | MSIX: `1.8.84.0`<br>OpenVINO: `1.6.1`<br>Insiders: `2026 7C`<br>GA: `2026 8D` |
 | [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `2.2451.48.0`<br>QAIRT: `2.45.41`<br>Released: `2026 7D` | MSIX: `2.2480.49.0`<br>QAIRT: `2.48.40`<br>Insiders: `2026 7C`<br>GA: `2026 8D` |
 | [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.68.0`<br>EP: 6059<br>Released: `2026 7D` | MSIX: `1.8.72.0`<br>EP: 1276<br>Insiders: `2026 7C`<br>GA: `2026 8D` |
-| [WebGPU (Microsoft)](#webgpu-experimental) | MSIX: `0.2.1.0` |  |
+| [WebGPU (Microsoft)](#webgpu-microsoft) | MSIX: `0.3.0.0`<br>Released: `2026-08-24` |  |
 
 ## Windows ML 1.8.x
 
@@ -29,8 +29,8 @@ The following execution providers are available to developers using [Microsoft.W
 | [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `1.8.30.0`<br>QAIRT: `2.40.0.251030`<br>Released: `2026 1D` |  | Any `1.8.x` version |
 | [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.68.0`<br>EP: 6059<br>Released: `2026 7D` | MSIX: `1.8.72.0`<br>EP: 1276<br>Insiders: `2026 7C`<br>GA: `2026 8D` | Any `1.8.x` version |
 
-> Release dates are in the format of "2025 11D", or "[YEAR] [MONTH][WEEK]". "2025 11D" means it was released on the "D" week (4th week) of November 2025.
-> Previews are released to Windows Insiders and are often released on the "A" week (1st week) of the month. Users must be in the Windows Insider program to get those versions.
+> Windows Update release dates are in the format of "2025 11D", or "[YEAR] [MONTH][WEEK]". "2025 11D" means it was released on the "D" week (4th week) of November 2025. Releases made available through other mechanisms use exact dates in `YYYY-MM-DD` format.
+> Previews are released to Windows Insiders and are often released on the "A" week (1st week) or "C" week (3rd week) of the month. Users must be in the Windows Insider program to get those versions.
 
 ## Release history
 
@@ -103,6 +103,7 @@ For release notes of each QNN QAIRT SDK version, see [Qualcomm AI Runtime (QAIRT
 
 ### WebGPU (Microsoft)
 
-| Version | Compatible with | Windows Update release | Release notes |
+| Version | Compatible with | Availability | Release notes |
 | --- | --- | --- | --- |
+| 0.3.0.0 | Windows ML 2.x | 2026-08-24 | |
 | 0.2.1.0 | Windows ML 2.x | | |
