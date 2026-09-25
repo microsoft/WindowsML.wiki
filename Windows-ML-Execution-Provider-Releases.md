@@ -8,11 +8,11 @@ The following execution providers are available to developers using [Microsoft.W
 
 | Execution provider | Current version and release date | Upcoming version and planned release dates |
 | --- | --- | --- |
-| [MIGraphX (AMD)](#migraphx-amd) | MSIX: `1.8.60.0`<br>GPU EP: `7.2.2608.30`<br>Released: `2026 8D` | MSIX: `1.8.64.0`<br>GPU EP: `7.2.2609.19`<br>Insiders: `2026 8C`<br>GA: `2026 9D` |
-| [NvTensorRtRtx (NVIDIA)](#nvtensorrtrtx-nvidia) | MSIX: `2.30.43.0`<br>Released: `2026 7D` | MSIX: `2.30.49.0`<br>Insiders: `2026 8C`<br>GA: `2026 9D` |
-| [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.84.0`<br>OpenVINO: `1.6.1`<br>Released: `2026 8D` | MSIX: `1.8.95.0`<br>Insiders: `2026 8C`<br>GA: `2026 9D` |
-| [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `2.2480.49.0`<br>QAIRT: `2.48.40`<br>Released: `2026 8D` | Insiders MSIX: `2.2490.52.0`<br>QAIRT: `2.49.40`<br>Insiders: `2026 8C` |
-| [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.72.0`<br>EP: 1276<br>Released: `2026 8D` | MSIX: `1.8.75.0`<br>EP: 1605<br>Insiders: `2026 8C`<br>GA: `2026 9D` |
+| [MIGraphX (AMD)](#migraphx-amd) | MSIX: `1.8.64.0`<br>GPU EP: `7.2.2609.19`<br>Released: `2026 9D` | MSIX: `1.8.65.0`<br>Insiders: `2026 9D`<br>GA: `2026 10D` |
+| [NvTensorRtRtx (NVIDIA)](#nvtensorrtrtx-nvidia) | MSIX: `2.30.49.0`<br>Released: `2026 9D` | MSIX: `2.30.51.0`<br>Insiders: `2026 9D`<br>GA: `2026 10D` |
+| [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.95.0`<br>Released: `2026 9D` |  |
+| [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `2.2480.49.0`<br>QAIRT: `2.48.40`<br>Released: `2026 8D` | MSIX: `2.2500.54.0`<br>QAIRT: `2.48.40`<br>Insiders: `2026 9D`<br>GA: `2026 10D` |
+| [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.75.0`<br>EP: 1605<br>Released: `2026 9D` | MSIX: `1.8.80.0`<br>Insiders: `2026 9D`<br>GA: `2026 10D` |
 | [WebGPU (Microsoft)](#webgpu-microsoft) | MSIX: `0.3.0.0`<br>Released: `2026-08-24` |  |
 
 ## Windows ML 1.8.x
@@ -23,11 +23,11 @@ The following execution providers are available to developers using [Microsoft.W
 
 | Execution provider | Current version and release date | Upcoming version and planned release dates | Required [Microsoft.WindowsAppSDK.ML](https://www.nuget.org/packages/Microsoft.WindowsAppSDK.ML) `1.8.x` |
 | --- | --- | --- | --- |
-| [MIGraphX (AMD)](#migraphx-amd) | MSIX: `1.8.60.0`<br>GPU EP: `7.2.2608.30`<br>Released: `2026 8D` | MSIX: `1.8.64.0`<br>GPU EP: `7.2.2609.19`<br>Insiders: `2026 8C`<br>GA: `2026 9D` | `1.8.2109` or greater |
+| [MIGraphX (AMD)](#migraphx-amd) | MSIX: `1.8.64.0`<br>GPU EP: `7.2.2609.19`<br>Released: `2026 9D` | MSIX: `1.8.65.0`<br>Insiders: `2026 9D`<br>GA: `2026 10D` | `1.8.2109` or greater |
 | [NvTensorRtRtx (NVIDIA)](#nvtensorrtrtx-nvidia) | MSIX: `1.8.24.0`<br>Released: `2026 2D` |  | Any `1.8.x` version |
-| [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.84.0`<br>OpenVINO: `1.6.1`<br>Released: `2026 8D` | MSIX: `1.8.95.0`<br>Insiders: `2026 8C`<br>GA: `2026 9D` | Any `1.8.x` version |
+| [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.95.0`<br>Released: `2026 9D` |  | Any `1.8.x` version |
 | [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `1.8.30.0`<br>QAIRT: `2.40.0.251030`<br>Released: `2026 1D` |  | Any `1.8.x` version |
-| [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.72.0`<br>EP: 1276<br>Released: `2026 8D` | MSIX: `1.8.75.0`<br>EP: 1605<br>Insiders: `2026 8C`<br>GA: `2026 9D` | Any `1.8.x` version |
+| [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.75.0`<br>EP: 1605<br>Released: `2026 9D` | MSIX: `1.8.80.0`<br>Insiders: `2026 9D`<br>GA: `2026 10D` | Any `1.8.x` version |
 
 > Windows Update release dates are in the format of "2025 11D", or "[YEAR] [MONTH][WEEK]". "2025 11D" means it was released on the "D" week (4th week) of November 2025. Releases made available through other mechanisms use exact dates in `YYYY-MM-DD` format.
 > Previews are released to Windows Insiders and are often released on the "A" week (1st week) or "C" week (3rd week) of the month. Users must be in the Windows Insider program to get those versions.
@@ -38,6 +38,7 @@ The following execution providers are available to developers using [Microsoft.W
 
 | Version | Compatible with | Windows Update release | Release notes |
 | --- | --- | --- | --- |
+| 1.8.64.0 | Windows ML 2.x and 1.8.x | 2026 9D | |
 | 1.8.60.0 | Windows ML 2.x and 1.8.x | 2026 8D | |
 | 1.8.57.0 | Windows ML 2.x and 1.8.x | 2026 6D | |
 | 1.8.56.0 | Windows ML 2.x and 1.8.x | 2026 5D | |
@@ -50,6 +51,7 @@ The following execution providers are available to developers using [Microsoft.W
 
 | Version | Compatible with | Windows Update release | Release notes |
 | --- | --- | --- | --- |
+| 2.30.49.0 | Windows ML 2.x | 2026 9D | |
 | 2.30.43.0 | Windows ML 2.x | 2026 7D | |
 | 0.0.40.0 | Windows ML 2.x | 2026 6D | |
 | 0.0.33.0 | Windows ML 2.x | 2026 5D | |
@@ -65,6 +67,7 @@ For release notes of each OpenVINO version, see the [OpenVINO NuGet package](htt
 
 | Version | Compatible with | Windows Update release | OpenVINO version |
 | --- | --- | --- | --- |
+| 1.8.95.0 | Windows ML 2.x and 1.8.x | 2026 9D | |
 | 1.8.84.0 | Windows ML 2.x and 1.8.x | 2026 8D | OpenVINO 1.6.1 |
 | 1.8.80.0 | Windows ML 2.x and 1.8.x | 2026 6D | OpenVINO 1.4.1 |
 | 1.8.79.0 | Windows ML 2.x and 1.8.x | 2026 5D | OpenVINO 1.4.0 |
@@ -92,6 +95,7 @@ For release notes of each QNN QAIRT SDK version, see [Qualcomm AI Runtime (QAIRT
 
 | Version | Compatible with | Windows Update release | Release notes |
 | --- | --- | --- | --- |
+| 1.8.75.0 | Windows ML 2.x and 1.8.x | 2026 9D | |
 | 1.8.72.0 | Windows ML 2.x and 1.8.x | 2026 8D | |
 | 1.8.68.0 | Windows ML 2.x and 1.8.x | 2026 7D | |
 | 1.8.63.0 | Windows ML 2.x and 1.8.x | 2026 6D | |
