@@ -113,5 +113,6 @@ For release notes of each QNN QAIRT SDK version, see [Qualcomm AI Runtime (QAIRT
 
 | Version | Compatible with | Availability | Release notes |
 | --- | --- | --- | --- |
+| 0.3.0.0 | Windows ML 2.x | 2026-09-24 | |
 | 0.3.0.0 | Windows ML 2.x | 2026-08-24 | |
 | 0.2.1.0 | Windows ML 2.x | | |
