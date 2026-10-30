@@ -113,6 +113,7 @@ For release notes of each QNN QAIRT SDK version, see [Qualcomm AI Runtime (QAIRT
 
 | Version | Compatible with | Availability | Release notes |
 | --- | --- | --- | --- |
+| 0.5.0.0 | Windows ML 2.x | 2026-10-30 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.5.0) |
 | 0.4.0.0 | Windows ML 2.x | 2026-09-24 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.4.0) |
 | 0.3.0.0 | Windows ML 2.x | 2026-08-24 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.3.0) |
 | 0.2.1.0 | Windows ML 2.x | | |
