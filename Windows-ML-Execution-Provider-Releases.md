@@ -39,7 +39,7 @@ The following execution providers are available to developers using [Microsoft.W
 
 ### AMD GPU and MIGraphX (AMD)
 
-The AMD GPU EP and MIGraphX EP are shipped in the same package, but the AMD GPU EP is only compatible with Windows ML 2.5.96 or greater, and was added in the 2026-10-28 release.
+The AMD GPU EP and MIGraphX EP are shipped in the same package, but the AMD GPU EP is only compatible with Windows ML 2.5.96 or greater, and was added in the 2026-10-28 release. MIGraphX is deprecated, and it is recommended developers transition to AMD GPU.
 
 | Version | Compatible with | Release date | Release notes |
 | --- | --- | --- | --- |
