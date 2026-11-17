@@ -15,7 +15,7 @@ The following execution providers are available to developers using [Microsoft.W
 | [OpenVINO (Intel)](#openvino-intel) | MSIX: `1.8.95.0`<br>Released: `2026 9D` | MSIX: `2.1080.97.0`<br>OpenVINO: `2026.4.1.22982`<br>Insiders: `2026-10-23`<br>GA: `2026-12-01` |
 | [QNN (Qualcomm)](#qnn-qualcomm) | MSIX: `2.2500.54.0`<br>QAIRT: `2.48.40`<br>Released: `2026-10-28` | MSIX: `2.2510.57.0`<br>QAIRT: `2.51.40.0`<br>Insiders: `2026-10-23`<br>GA: `2026-12-01` |
 | [VitisAI (AMD)](#vitisai-amd) | MSIX: `1.8.80.0`<br>Released: `2026-10-28` | MSIX: `2.1000.81.0`<br>Insiders: `2026-10-23`<br>GA: `2026-12-01` |
-| [WebGPU (Microsoft)](#webgpu-microsoft) | MSIX: `0.5.0.0`<br>Released: `2026-10-28` |  |
+| [WebGPU (Microsoft)](#webgpu-microsoft) | MSIX: `0.6.0.0`<br>Released: `2026-11-16` |  |
 
 ## Windows ML 1.8.x
 
@@ -122,6 +122,7 @@ For release notes of each QNN QAIRT SDK version, see [Qualcomm AI Runtime (QAIRT
 
 | Version | Compatible with | Release date | Release notes |
 | --- | --- | --- | --- |
+| 0.6.0.0 | Windows ML 2.x | 2026-11-16 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.6.0) |
 | 0.5.0.0 | Windows ML 2.x | 2026-10-28 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.5.0) |
 | 0.4.0.0 | Windows ML 2.x | 2026-09-24 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.4.0) |
 | 0.3.0.0 | Windows ML 2.x | 2026-08-24 | [link](https://github.com/microsoft/onnxruntime/releases/tag/plugin-ep-webgpu%2Fv0.3.0) |
